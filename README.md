@@ -1,0 +1,1 @@
+Modeled the physical dynamics of a 6-DOF UR5e manipulator in MATLAB/Simulink using the Robotics System Toolbox and Simscape Multibody. Additionally, developed, tuned, and comparatively simulated PD and Impedance torque-control architectures to ensure compliance with strict industrial performance criteria.
